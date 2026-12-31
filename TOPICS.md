@@ -2,7 +2,7 @@
 - [x] why-plane-windows-are-round
 - [x] why-manhole-covers-are-round
 - [x] golf-ball-dimples
-- [ ] why-pen-caps-have-holes
+- [x] why-pen-caps-have-holes
 - [ ] why-train-tracks-sit-on-gravel
 - [ ] why-keyboards-are-not-alphabetical
 - [ ] why-bubbles-are-round
