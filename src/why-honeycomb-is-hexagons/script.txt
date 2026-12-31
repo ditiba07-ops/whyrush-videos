@@ -1,0 +1,9 @@
+Bees don't start with hexagons. They start with circles.
+And they can't waste wax. Making it burns a lot of honey.
+So which shape needs the least wall?
+Circles leave gaps between them.
+Triangles and squares fit, but they use more wall.
+Hexagons fit perfectly, with the least wall of all.
+People guessed that two thousand years ago. The full proof came in nineteen ninety-nine.
+And those round cells? As bees work the warm wax, the walls straighten into hexagons.
+Six sides, no gaps, less wax.

@@ -6,7 +6,7 @@
 - [x] why-train-tracks-sit-on-gravel
 - [x] why-keyboards-are-not-alphabetical
 - [x] why-bubbles-are-round
-- [ ] why-honeycomb-is-hexagons
+- [x] why-honeycomb-is-hexagons
 - [ ] why-tennis-balls-are-fuzzy
 - [ ] why-stop-signs-have-eight-sides
 - [ ] why-ice-floats
