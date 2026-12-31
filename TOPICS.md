@@ -1,0 +1,34 @@
+# Topics
+- [x] why-plane-windows-are-round
+- [x] why-manhole-covers-are-round
+- [x] golf-ball-dimples
+- [ ] why-pen-caps-have-holes
+- [ ] why-train-tracks-sit-on-gravel
+- [ ] why-keyboards-are-not-alphabetical
+- [ ] why-bubbles-are-round
+- [ ] why-honeycomb-is-hexagons
+- [ ] why-tennis-balls-are-fuzzy
+- [ ] why-stop-signs-have-eight-sides
+- [ ] why-ice-floats
+- [ ] why-cans-have-a-dome-at-the-bottom
+- [ ] why-the-sky-turns-red-at-sunset
+- [ ] why-power-lines-hum
+- [ ] why-bridges-have-gaps
+- [ ] why-tires-are-black
+- [ ] why-popcorn-pops
+- [ ] why-clocks-go-clockwise
+- [ ] why-wheels-look-like-they-spin-backwards
+- [ ] why-coins-have-ridges
+- [ ] why-plane-wings-bend
+- [ ] why-tall-buildings-sway
+- [ ] why-fridge-doors-are-hard-to-reopen
+- [ ] why-geese-fly-in-a-v
+- [ ] why-cooling-towers-are-curved
+- [ ] why-lightning-zigzags
+- [ ] why-ships-made-of-steel-float
+- [ ] why-you-hear-the-sea-in-a-shell
+- [ ] why-road-signs-glow-at-night
+- [ ] why-pizza-boxes-are-square
+- [ ] why-satellites-do-not-fall
+- [ ] why-plane-window-has-a-tiny-hole
+- [ ] why-soap-cleans-grease

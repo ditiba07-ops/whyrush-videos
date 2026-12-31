@@ -9,7 +9,7 @@ def grab(pg,t):return base64.b64decode(pg.evaluate(G,t).split(',')[1])
 def part(a):
     i,s,e=a
     with sync_playwright() as p:
-        b,pg=page(p);f=subprocess.Popen(f'ffmpeg -y -loglevel error -f image2pipe -framerate 30 -c:v mjpeg -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -crf 17 -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 p{i}.mp4'.split(),stdin=subprocess.PIPE)
+        b,pg=page(p);f=subprocess.Popen(f'ffmpeg -y -loglevel error -f image2pipe -framerate 30 -c:v mjpeg -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -crf 20 -preset veryfast -colorspace bt709 -color_primaries bt709 -color_trc bt709 p{i}.mp4'.split(),stdin=subprocess.PIPE)
         for n in range(s,e):f.stdin.write(grab(pg,n/30))
         f.stdin.close();assert f.wait()==0;b.close()
 if __name__=='__main__':
