@@ -5,7 +5,7 @@
 - [x] why-pen-caps-have-holes
 - [x] why-train-tracks-sit-on-gravel
 - [x] why-keyboards-are-not-alphabetical
-- [ ] why-bubbles-are-round
+- [x] why-bubbles-are-round
 - [ ] why-honeycomb-is-hexagons
 - [ ] why-tennis-balls-are-fuzzy
 - [ ] why-stop-signs-have-eight-sides
