@@ -3,7 +3,7 @@
 - [x] why-manhole-covers-are-round
 - [x] golf-ball-dimples
 - [x] why-pen-caps-have-holes
-- [ ] why-train-tracks-sit-on-gravel
+- [x] why-train-tracks-sit-on-gravel
 - [ ] why-keyboards-are-not-alphabetical
 - [ ] why-bubbles-are-round
 - [ ] why-honeycomb-is-hexagons
