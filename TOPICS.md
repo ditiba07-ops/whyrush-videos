@@ -9,7 +9,7 @@
 - [x] why-honeycomb-is-hexagons
 - [x] why-tennis-balls-are-fuzzy
 - [x] why-stop-signs-have-eight-sides
-- [ ] why-ice-floats
+- [x] why-ice-floats
 - [ ] why-cans-have-a-dome-at-the-bottom
 - [ ] why-the-sky-turns-red-at-sunset
 - [ ] why-power-lines-hum
