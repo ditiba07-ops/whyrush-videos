@@ -7,7 +7,7 @@
 - [x] why-keyboards-are-not-alphabetical
 - [x] why-bubbles-are-round
 - [x] why-honeycomb-is-hexagons
-- [ ] why-tennis-balls-are-fuzzy
+- [x] why-tennis-balls-are-fuzzy
 - [ ] why-stop-signs-have-eight-sides
 - [ ] why-ice-floats
 - [ ] why-cans-have-a-dome-at-the-bottom
