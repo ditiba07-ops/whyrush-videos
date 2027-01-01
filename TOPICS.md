@@ -8,7 +8,7 @@
 - [x] why-bubbles-are-round
 - [x] why-honeycomb-is-hexagons
 - [x] why-tennis-balls-are-fuzzy
-- [ ] why-stop-signs-have-eight-sides
+- [x] why-stop-signs-have-eight-sides
 - [ ] why-ice-floats
 - [ ] why-cans-have-a-dome-at-the-bottom
 - [ ] why-the-sky-turns-red-at-sunset
