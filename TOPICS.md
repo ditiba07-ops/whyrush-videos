@@ -16,6 +16,7 @@
 - [ ] why-bridges-have-gaps
 - [ ] why-tires-are-black
 - [ ] why-popcorn-pops
+- [ ] why-warning-signs-are-triangles-in-europe
 - [ ] why-clocks-go-clockwise
 - [ ] why-wheels-look-like-they-spin-backwards
 - [ ] why-coins-have-ridges
