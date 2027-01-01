@@ -10,7 +10,7 @@
 - [x] why-tennis-balls-are-fuzzy
 - [x] why-stop-signs-have-eight-sides
 - [x] why-ice-floats
-- [ ] why-cans-have-a-dome-at-the-bottom
+- [x] why-cans-have-a-dome-at-the-bottom
 - [ ] why-the-sky-turns-red-at-sunset
 - [ ] why-power-lines-hum
 - [ ] why-bridges-have-gaps
