@@ -12,7 +12,7 @@
 - [x] why-ice-floats
 - [x] why-cans-have-a-dome-at-the-bottom
 - [x] why-the-sky-turns-red-at-sunset
-- [ ] why-power-lines-hum
+- [x] why-power-lines-hum
 - [ ] why-bridges-have-gaps
 - [ ] why-tires-are-black
 - [ ] why-popcorn-pops
