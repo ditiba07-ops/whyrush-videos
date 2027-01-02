@@ -13,7 +13,7 @@
 - [x] why-cans-have-a-dome-at-the-bottom
 - [x] why-the-sky-turns-red-at-sunset
 - [x] why-power-lines-hum
-- [ ] why-bridges-have-gaps
+- [x] why-bridges-have-gaps
 - [ ] why-tires-are-black
 - [ ] why-popcorn-pops
 - [ ] why-warning-signs-are-triangles-in-europe
